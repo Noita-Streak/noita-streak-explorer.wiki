@@ -8,7 +8,7 @@ Luaはどちらかというとマイナー言語の部類に入るため、恐�
 Luaの基本文法はドットインストールで学ぶのが手っ取り早いです。
 無料で動画による学習ができます。
 
->https://dotinstall.com/lessons/basic_lua
+- https://dotinstall.com/lessons/basic_lua
 
 ## ドキュメント
 
@@ -22,4 +22,4 @@ Luaの基本文法はドットインストールで学ぶのが手っ取り早�
 Luaを学ぶとなるとLuaコードを実行できる環境は必要ですが、WindowsでLua環境を用意するのはやや面倒です。
 NoitaのMODとして動かして試す形でも問題はありませんが、以下のサイトを利用すればWeb上でLuaの挙動確認ができるため便利です。
 
-https://www.jdoodle.com/execute-lua-online
+- https://www.jdoodle.com/execute-lua-online
